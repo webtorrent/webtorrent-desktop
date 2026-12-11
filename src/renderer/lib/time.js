@@ -6,7 +6,7 @@ function calculateEta (missing, downloadSpeed) {
   if (downloadSpeed === 0 || missing === 0) return
 
   const rawEta = missing / downloadSpeed
-  const hours = Math.floor(rawEta / 3600) % 24
+  const hours = Math.floor(rawEta / 3600)
   const minutes = Math.floor(rawEta / 60) % 60
   const seconds = Math.floor(rawEta % 60)
 
